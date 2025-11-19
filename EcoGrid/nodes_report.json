@@ -1,0 +1,42 @@
+[
+  {
+    "id": "Sub1",
+    "tipo": "Subestação",
+    "capacity": 1000,
+    "load": 200,
+    "available": 800,
+    "unit": "kW"
+  },
+  {
+    "id": "Sub2",
+    "tipo": "Subestação",
+    "capacity": 800,
+    "load": 300,
+    "available": 500,
+    "unit": "kW"
+  },
+  {
+    "id": "C1",
+    "tipo": "Consumidor",
+    "capacity": 100,
+    "load": 90,
+    "available": 10,
+    "unit": "kW"
+  },
+  {
+    "id": "C2",
+    "tipo": "Consumidor",
+    "capacity": 120,
+    "load": 110,
+    "available": 10,
+    "unit": "kW"
+  },
+  {
+    "id": "C3",
+    "tipo": "Consumidor",
+    "capacity": 80,
+    "load": 70,
+    "available": 10,
+    "unit": "kW"
+  }
+]
